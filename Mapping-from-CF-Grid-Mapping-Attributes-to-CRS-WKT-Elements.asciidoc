@@ -19,10 +19,10 @@ The following files are provided to list the various possible Datum, Ellipsoid a
 *   prime_meridian.csv - Prime Meridian parameters from the EPSG database (source: GDAL/OGR) 
 
 .Existing (CF-1.6) CF Grid Mapping Attributes
-=========================================================================================================================
-CF Grid Mapping Attribute 	Corresponding WKT Syntax (1)
-earth_radius 	SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, 0.0, ...]
-false_easting 	PARAMETER["False easting", <value>]
+|=========================================================================================================================
+|CF Grid Mapping Attribute 	Corresponding WKT Syntax (1)
+|earth_radius 	SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, 0.0, ...]
+|false_easting 	PARAMETER["False easting", <value>]
 false_northing 	PARAMETER["False northing", <value>]
 grid_mapping_name 	no known equivalent
 grid_north_pole_latitude 	no known equivalent
