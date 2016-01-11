@@ -6,11 +6,11 @@ The following tables list translations of projection parameter names between CF 
 
 The various representations listed are:
 
-    CF The CF-1.6 (and possibly CF-1.7) parameter names
-    OGC WKT The names following OGC WKT specification (used by GDAL/OGR and CadCorp?)
-    PROJ.4 The names used in the PROJ.4 software (​http://trac.osgeo.org/proj/)
-    EPSG The names and codes used in the EPSG Geodetic Parameter Dataset (​http://www.epsg.org/ and ​http://www.epsg-registry.org/)
-    GeoTIFF ID The names used in the GeoTIFF raster format (​http://trac.osgeo.org/geotiff/) 
+*   CF The CF-1.6 (and possibly CF-1.7) parameter names
+*   OGC WKT The names following OGC WKT specification (used by GDAL/OGR and CadCorp?)
+*   PROJ.4 The names used in the PROJ.4 software (​http://trac.osgeo.org/proj/)
+*   EPSG The names and codes used in the EPSG Geodetic Parameter Dataset (​http://www.epsg.org/ and ​http://www.epsg-registry.org/)
+*   *GeoTIFF ID* The names used in the GeoTIFF raster format (​http://trac.osgeo.org/geotiff/) 
 
 The following files are provided to list the various possible Datum, Ellipsoid and Prime Meridian names (in support of CF proposal 80)
 
