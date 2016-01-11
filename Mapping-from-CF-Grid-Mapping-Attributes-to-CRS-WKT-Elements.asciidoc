@@ -1,6 +1,6 @@
 These _provisional_ mappings have been compiled to support, among other things, CF proposals http://cf-trac.llnl.gov/trac/ticket/69[69] and http://cf-trac.llnl.gov/trac/ticket/80[80]; which have been incorporated in the CF Conventions document version 1.7. If you spot any errors or omissions, please email the authors (Phil Bentley and Etienne Tourigny) or the CF mailing list, or else update this wiki page.
 
-In Tables 1 and 2 the names of WKT PARAMETER elements follow the names of coordinate operation parameters defined in the ​EPSG geodetic parameter registry.
+In Tables 1 and 2 the names of WKT PARAMETER elements follow the names of coordinate operation parameters defined in the ​http://www.epsg-registry.org/[EPSG geodetic parameter registry].
 
 The following tables list translations of projection parameter names between CF and various other representations (such as OGC WKT, EPSG and PROJ.4). The information was obtained from various sources, including ​http://www.remotesensing.org/geotiff/proj_list/ .
 
