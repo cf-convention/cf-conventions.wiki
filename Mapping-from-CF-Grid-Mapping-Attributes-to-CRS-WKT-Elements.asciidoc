@@ -20,7 +20,7 @@ The following files are provided to list the various possible Datum, Ellipsoid a
 
 .Existing (CF-1.6) CF Grid Mapping Attributes
 |=========================================================================================================================
-|CF Grid Mapping Attribute 	Corresponding WKT Syntax (1)
+|CF Grid Mapping Attribute 	|Corresponding WKT Syntax (1)
 |earth_radius 	|SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, 0.0, ...]
 |false_easting 	|PARAMETER["False easting", <value>]
 |false_northing 	|PARAMETER["False northing", <value>]
