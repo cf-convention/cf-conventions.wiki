@@ -12,8 +12,8 @@ The various representations listed are:
 *   *EPSG* The names and codes used in the EPSG Geodetic Parameter Dataset (http://www.epsg.org/ and http://www.epsg-registry.org/)
 *   *GeoTIFF ID* The names used in the GeoTIFF raster format (​http://trac.osgeo.org/geotiff/) 
 
-The following files are provided to list the various possible Datum, Ellipsoid and Prime Meridian names (in support of CF proposal 80)
+The following files are provided to list the various possible Datum, Ellipsoid and Prime Meridian names (in support of CF proposal http://cf-trac.llnl.gov/trac/ticket/80[80])
 
-    horiz_datum.csv - horizontal datum parameters for use as reference for CF-1.7 (source: GDAL/OGR, modified by Etienne Tourigny)
-    ellipsoid.csv - Ellipsoid parameters from the EPSG database (source: GDAL/OGR)
-    prime_meridian.csv - Prime Meridian parameters from the EPSG database (source: GDAL/OGR) 
+*   horiz_datum.csv - horizontal datum parameters for use as reference for CF-1.7 (source: GDAL/OGR, modified by Etienne Tourigny)
+*   ellipsoid.csv - Ellipsoid parameters from the EPSG database (source: GDAL/OGR)
+*   prime_meridian.csv - Prime Meridian parameters from the EPSG database (source: GDAL/OGR) 
