@@ -18,7 +18,7 @@ The following files are provided to list the various possible Datum, Ellipsoid a
 *   ellipsoid.csv - Ellipsoid parameters from the EPSG database (source: GDAL/OGR)
 *   prime_meridian.csv - Prime Meridian parameters from the EPSG database (source: GDAL/OGR) 
 
-.*Existing (CF-1.6) CF Grid Mapping Attributes*
+*.**Existing (CF-1.6) CF Grid Mapping Attributes*
 |=========================================================================================================================
 |*CF Grid Mapping Attribute* 	|*Corresponding WKT Syntax* (1)
 |earth_radius 	|SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, 0.0, ...]
