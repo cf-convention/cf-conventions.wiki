@@ -36,8 +36,8 @@ The following files are provided to list the various possible Datum, Ellipsoid a
 |perspective_point_height 	|PARAMETER["Viewpoint height", <value>]
 |scale_factor_at_central_meridian 	|PARAMETER["Scale factor at natural origin", <value>]
 |scale_factor_at_projection_origin 	|PARAMETER["Scale factor at natural origin", <value>]
-semi_major_axis 	|SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, <inverse_flattening>, ...]
-semi_minor_axis 	no direct equivalent, the SPHEROID element is used to define ellipsoid geometry
-standard_parallel (one parallel) 	PARAMETER["Latitude of standard parallel", <value>]
-standard_parallel (two parallels) 	PARAMETER["Latitude of 1st standard parallel", <value>], PARAMETER["Latitude of 2nd standard parallel", <value>]
-straight_vertical_longitude_from_pole 	PARAMETER["Longitude of origin", <value>]
+|semi_major_axis 	|SPHEROID["<reference_ellipsoid_name>", <semi_major_axis>, <inverse_flattening>, ...]
+|semi_minor_axis 	|no direct equivalent, the SPHEROID element is used to define ellipsoid geometry
+|standard_parallel (one parallel) 	|PARAMETER["Latitude of standard parallel", <value>]
+|standard_parallel (two parallels) 	|PARAMETER["Latitude of 1st standard parallel", <value>], PARAMETER["Latitude of 2nd standard parallel", <value>]
+|straight_vertical_longitude_from_pole 	|PARAMETER["Longitude of origin", <value>]
