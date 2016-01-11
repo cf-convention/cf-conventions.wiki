@@ -2,7 +2,7 @@ These _provisional_ mappings have been compiled to support, among other things, 
 
 In Tables 1 and 2 the names of WKT PARAMETER elements follow the names of coordinate operation parameters defined in the ​ http://www.epsg-registry.org/[EPSG geodetic parameter registry].
 
-The following tables list translations of projection parameter names between CF and various other representations (such as OGC WKT, EPSG and PROJ.4). The information was obtained from various sources, including ​http://www.remotesensing.org/  foo bar /geotiff/proj_list/ .
+The following tables list translations of projection parameter names between CF and various other representations (such as OGC WKT, EPSG and PROJ.4). The information was obtained from various sources, including ​http://www.remotesensing.org/geotiff/proj_list/ .
 
 The various representations listed are:
 
