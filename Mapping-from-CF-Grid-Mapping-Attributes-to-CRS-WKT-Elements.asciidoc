@@ -43,19 +43,3 @@ The following files are provided to list the various possible Datum, Ellipsoid a
 |straight_vertical_longitude_from_pole 	|PARAMETER["Longitude of origin", <value>]
 |===============
 
-[[table-supported-units]]
-.Supported Units
-[options="header",caption="Table 3.1. "]
-|===============
-| Factor | Prefix | Abbreviation | | Factor | Prefix | Abbreviation
-| 1e1 | deca,deka | da | | 1e-1 | deci | d
-| 1e2 | hecto | h | | 1e-2 | centi | c
-| 1e3 | kilo | k | | 1e-3 | milli | m
-| 1e6 | mega | M | | 1e-6 | micro | u
-| 1e9 | giga | G | | 1e-9 | nano | n
-| 1e12 | tera | T | | 1e-12 | pico | p
-| 1e15 | peta | P | | 1e-15 | femto | f
-| 1e18 | exa | E | | 1e-18 | atto | a
-| 1e21 | zetta | Z | | 1e-21 | zepto | z
-| 1e24 | yotta | Y | | 1e-24 | yocto | y
-|===============
