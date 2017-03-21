@@ -409,7 +409,8 @@ defined in the http://www.epsg-registry.org/[​EPSG geodetic parameter registry
 
 |====
 
-=== Attachments (3) (work in progress)
+=== Attachments (3)
+These attachments are available both at the following urls and here on github wiki pages named horiz_datum.csv, ellipsoid.csv, and prime_meridian.csv.
 
 *   /trac/attachment/wiki/Cf2CrsWkt/horiz_datum.csv[horiz_datum.csv]/trac/raw-attachment/wiki/Cf2CrsWkt/horiz_datum.csv[​]
        (43.2 KB) -
