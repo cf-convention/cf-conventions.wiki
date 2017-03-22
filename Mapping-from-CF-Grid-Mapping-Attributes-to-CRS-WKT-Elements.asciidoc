@@ -410,15 +410,14 @@ defined in the http://www.epsg-registry.org/[​EPSG geodetic parameter registry
 |====
 
 === Attachments (3)
-These attachments are available both at the following urls and here on github wiki pages named horiz_datum.csv, ellipsoid.csv, and prime_meridian.csv.
 
-*   /trac/attachment/wiki/Cf2CrsWkt/horiz_datum.csv[horiz_datum.csv]/trac/raw-attachment/wiki/Cf2CrsWkt/horiz_datum.csv[​]
+*   link:./csv/horiz_datum.csv[horiz_datum]
        (43.2 KB) -
                 "horizontal datum parameters for use as reference for CF-1.7"
-*   /trac/attachment/wiki/Cf2CrsWkt/ellipsoid.csv[ellipsoid.csv]/trac/raw-attachment/wiki/Cf2CrsWkt/ellipsoid.csv[​]
+*   link:./csv/ellipsoid.csv[ellipsoid]
        (13.5 KB) -
                  "Ellipsoid parameters from the EPSG database (source: GDAL/OGR)"
-*   /trac/attachment/wiki/Cf2CrsWkt/prime_meridian.csv[prime_meridian.csv]/trac/raw-attachment/wiki/Cf2CrsWkt/prime_meridian.csv[​]
+*  link:./csv/prime_meridian.csv[prime_meridian] 
        (1.6 KB) -
                 "Prime Meridian parameters from the EPSG database (source: GDAL/OGR)"
-*  link:./csv/prime_meridian.csv[prime_meridian]
+
