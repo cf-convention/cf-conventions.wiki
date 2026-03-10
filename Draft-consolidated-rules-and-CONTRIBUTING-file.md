@@ -82,7 +82,7 @@ Detailed review of the ~~text~~ **textual changes** may take place **either in t
 This is so that the ~~scientific~~ **conceptual** development of the proposal is easily found in one place, i.e. the GitHub issue.
 
 ~~In general, issues should be used for discussion of proposed changes and pull requests should be used for review of agreed upon changes.
-In other words, if the content or concept of what is being proposed needs to be vetted by the community it should be vetted in an issue.~~
+In other words, if the content or concept of what is being proposed needs to be vetted by the community it should be vetted in an issue.
 If the proposal is non-controversial (such as a typo correction) or has been agreed to in concept in an issue~~
 
 It is expected that everyone with an interest will contribute to the discussion and to achieving a consensus ~~during this stage~~ **in the GitHub issue**.
