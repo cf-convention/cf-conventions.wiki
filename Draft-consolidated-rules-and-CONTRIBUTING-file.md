@@ -267,6 +267,8 @@ and
 
 **The documents refer to the "CF conventions" like that (like the website URL), not as the "CF convention" (singular) or the "CF standard", and they are written impersonally, not as "We".**
 
+----
+
 ### Infrastructure guide
 
 _See [548](https://github.com/cf-convention/cf-convention.github.io/issues/548)._
