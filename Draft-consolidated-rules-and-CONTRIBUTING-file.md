@@ -249,9 +249,9 @@ The issue may subsequently be reopened and the `dormant` label removed by anyone
 
 ### Pull requests
 
-Pull requests should be submitted to the `main` branch of this repository.
+Pull requests should be submitted to the `main` branch of the repository.
 Use of other branches is at the discretion of the repository administrators.
-It is recommended that pull requests are created on a branch of a personal fork of this repository.
+It is recommended that pull requests are created on a branch of a personal fork of the repository.
 Comments in pull requests should be avoided, unless discussing changes to the wording of a proposal that do not impact on the agreed meaning.
 
 ----
