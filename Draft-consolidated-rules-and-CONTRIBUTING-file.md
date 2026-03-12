@@ -44,7 +44,7 @@ To propose such a change, include it in the existing open `defect` issue for "Tr
 The [rules for enhancements](#enhancement_rules) (1) and the [rules for defects](#defect_rules) (2 and 3) are different, as described below.
 
 **Changes to the standard name guidelines are classified as enhancements or corrections to defects, and follow the same [rules for enhancements](#enhancement_rules) and [rules for defects](#defect_rules).
-Since the standard name guidelines are stored in the [CF vocabularies repository](https://github.com/cf-convention/vocabularies), `enhancement` and `defect` issues applying to the guidelines should be opened in that repository, not in the conventions repository.
+Since the standard name guidelines are stored in the [CF vocabularies repository](https://github.com/cf-convention/vocabularies), `enhancement` and `defect` issues applying to the guidelines should be opened in that repository, not in the conventions repository.**
 
 ----
 
@@ -71,7 +71,7 @@ All versions of the standard and conformance documents are kept available online
 
 ----
 
-### <a name="enhancement_rules">Rules for enhancements to the CF conventions</a>
+### <a name="enhancement_rules">Rules for enhancements to the CF conventions and the CF standard name guidelines</a>
 
 **These rules apply to proposing material changes to the CF conventions or the CF standard name guidelines.**
 The discussion takes place in a GitHub `enhancement` issue and all may participate.
@@ -211,18 +211,21 @@ Data written ~~with the flawed version~~ **according to the flawed convention** 
 
 ### <a name="defect_rules">Rules for Correcting Defects in CF Documents
 
+**These rules apply to correcting defects in the CF conventions and conformance documents and the standard name guidelines.**
+
 Errors in the documents can be corrected under these rules if it is clear that the text as it stands isn't what was **intended** ~~because of a typographical or some other error~~. **Errors are of two kinds:**
 
 * **Substantial defects, when the text is unclear, or could be interpreted in a way which isn't what was intended when the convention was agreed.**
 
 * **Trivial defects e.g. typographical errors, which make the document less usable but do not cause misinterpretations.**
 
-These rules can't be followed for making substantive changes **to the conventions,** which must follow the [rules for enhancements](#enhancement_rules).
+These rules can't be followed for making substantive changes, which must follow the [rules for enhancements](#enhancement_rules).
 
 ~~Errors in the standard names can alternatively be pointed out on the CF email list, and implemented by the manager of CF standard names (Alison) as part of a regular update.~~ [_I think this belongs elsewhere._]
 
 If someone thinks there is an error in a document, they should use a GitHub issue of type `defect` to point it out and to state what should be done to the text in order to correct the error.
-A new `defect` issue should be opened for substantial defects; trivial defects should be included it in the existing open `defect` issue for "Trivial defects in the current working version".
+**A new `defect` issue should be opened for a substantial defect in the conventions and conformance documents, and any defect in the standard name guidelines.**
+Trivial defects to the conventions and conformance documents should be included it in the existing open `defect` issue for "Trivial defects in the current working version".**
 A corresponding GitHub pull request can also be submitted at the same time as the issue.
 
 The correction is held to have been agreed if three weeks pass without anyone disagreeing with it.
