@@ -239,9 +239,9 @@ In this case the issue should be closed, and the change should be proposed as an
 
 ### Dormant issues
 
-If an issue falls silent for more than six months without conclusion, any member of the conventions committee may post on the issue to encourage any interested person to resume it within three weeks, if they wish it to remain open.
+**If an issue falls silent for more than six months without conclusion, any member of the conventions committee may post on the issue to encourage any interested person to resume it within three weeks, if they wish it to remain open.
 If discussion does not resume within three weeks, the issue should be closed with the `dormant` label attached.
-The issue may subsequently be reopened and the `dormant` label removed by anyone wishing the continue the discussion.
+The issue may subsequently be reopened and the `dormant` label removed by anyone wishing the continue the discussion.**
 
 ----
 
