@@ -22,14 +22,14 @@ Your contribution is valuable and the community will be happy to give a hand.
 
 **[_This preamble is all new_]**
 
-These rules apply to the CF conventions document and the conformance document _and the standard name guidelines?_
+These rules apply to the CF conventions document and the conformance document.
 ~~This set of guidelines provides a brief overview of~~ **They describe** the practices and procedures that should be used in fixing, updating, or adding to the conventions.
 ~~It builds on the [rules for CF Convention changes.](https://cfconventions.org/rules.html)~~
 
 ~~Practically~~ All changes to these documents are ~~documented~~ **proposed** and discussed in an [issue](https://github.com/cf-convention/cf-conventions/issues) and ~~fixed~~ **implemented** in a related [pull request](https://github.com/cf-convention/cf-conventions/compare) in the CF [conventions GitHub repository](https://github.com/cf-convention/cf-conventions), which contains the source of the CF conventions documents.
 Changes are of three kinds:
 
-1. Enhancements, which add new capabilities or improve existing ones. Removing or making a recommendation against an existing convention is also an enhancement, but these are very uncommon because of design principle 9 of [section 1.2](https://cfconventions.org/cf-conventions/cf-conventions.html#design). See also the [rules for recifying flaws](#flaw_rules) in the conventions.
+1. Enhancements, which add new capabilities or improve existing ones. Removing or making a recommendation against an existing convention is also an enhancement, but these are very uncommon because of design principle 9 of [section 1.2](https://cfconventions.org/cf-conventions/cf-conventions.html#design). See also the [rules for rectifying flaws](#flaw_rules) in the conventions.
 
 2. Corrections to substantial defects, when the text is unclear, or could be interpreted in a way which isn't what was intended when the convention was agreed.
 
@@ -42,6 +42,9 @@ Changes for trivial defects (3) are not noted in the revision history.
 To propose such a change, include it in the existing open `defect` issue for "Trivial defects in the current working version".
 
 The [rules for enhancements](#enhancement_rules) (1) and the [rules for defects](#defect_rules) (2 and 3) are different, as described below.
+
+**Changes to the standard name guidelines are classified as enhancements or corrections to defects, and follow the same [rules for enhancements](#enhancement_rules) and [rules for defects](#defect_rules).
+Since the standard name guidelines are stored in the [CF vocabularies repository](https://github.com/cf-convention/vocabularies), `enhancement` and `defect` issues applying to the guidelines should be opened in that repository, not in the conventions repository.
 
 ----
 
@@ -70,7 +73,7 @@ All versions of the standard and conformance documents are kept available online
 
 ### <a name="enhancement_rules">Rules for enhancements to the CF conventions</a>
 
-**These rules apply to proposing material changes to the CF conventions.**
+**These rules apply to proposing material changes to the CF conventions or the CF standard name guidelines.**
 The discussion takes place in a GitHub `enhancement` issue and all may participate.
 A given proposal should be discussed as one issue. It shouldn't fork or be superseded by another one, unless that reflects what has happened to the proposal.
 This is so it is easy to trace the discussion that led to a given agreed proposal.
@@ -107,8 +110,11 @@ When discussions around an issue have concluded positively, the moderator announ
 A maintainer (who might be the moderator!) merges the issue at earliest on the announced date.~~
 
 The moderator ~~periodically summarises discussion on github, keeps it~~ **should try to keep the discussion** moving forward ~~and tries to achieve~~ **towards** a consensus.
-The moderator is encouraged to organize ~~conference calls and/or webex-type interactions~~ **discussion meetings** if this might help resolve an issue more quickly.
 **If the discussion stalls before reaching a conclusion, the moderator should try to restart it, for instance by asking specific individuals to respond to particular points, to clarify whether they support the proposal or whether they have outstanding concerns.**
+
+The moderator is encouraged to organize ~~conference calls and/or webex-type interactions~~ **discussion meetings** if this might help resolve an issue more quickly.
+**The arguments presented and any conclusions reached in such a meeting should be summarised afterwards in the GitHub issue, for the record and so that everyone can continue to be involved in further discussion.
+An LLM might help by drafting a summary of an oral discussion if a recording is made of it.**
 
 **If it proves impossible to resolve disagreements after considerable efforts by discussion on GitHub and in one-off meetings, anyone may propose on the issue that a group should be convened to meet online with the aim of reaching decisions on the issue on behalf of the community.
 When this proposal is made, anyone who is concerned about the outcome of the issue should be strongly encouraged to join the group.
