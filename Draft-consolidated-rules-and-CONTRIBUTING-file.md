@@ -139,11 +139,11 @@ Alternatively, the suggested conclusion may be that no change should be made, ei
 **For the suggested conclusion to be accepted,** at least three contributors to the discussion must have expressed support for it **in its current form**, including at least two members of the conventions committee. If the moderator personally expresses support, they can be counted among the supporters.
 **If this condition is satisfied,** and no concerns are expressed within the three weeks, **the discussion is concluded as suggested.**
 
-**If the conclusion is that no change should be made, the moderator or a committee member attaches the appropriate label to the GitHub issue and closes it by stating the outcome.**
+**If the conclusion is that no change should be made, the moderator or a committee member attaches the `agreement_not_to_change` label to the GitHub issue and closes it by stating the outcome.**
 ~~An issue may be closed without the merging of a pull request if the change was not accepted by the community.~~
 In this case the issue may be reopened for further discussion at a later date.
 
-**Otherwise, the proposal is accepted in the agreed form as soon as the pull request is ready, including an entry for the issue in the revision history at the end of the conventions document. The moderator or a committee member attaches the appropriate label to the GitHub issue, checks that the pull request is linked to the issue, merges the pull request and closes the issue by stating the outcome.**
+**Otherwise, the proposal is accepted in the agreed form as soon as the pull request is ready, including an entry for the issue in the revision history at the end of the conventions document. The moderator or a committee member attaches the `change_agreed` label to the GitHub issue, checks that the pull request is linked to the issue, merges the pull request and closes the issue by stating the outcome.**
 
 If subsequent discussion is required after the pull request has been merged then a new issue should be raised, rather than reopening the closed issue.
 
