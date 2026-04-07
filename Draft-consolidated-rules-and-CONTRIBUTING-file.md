@@ -2,7 +2,7 @@ _See [issue 369](https://github.com/cf-convention/cf-conventions/issues/369).
 This file consolidates the text from the existing [rules for changes](https://cfconventions.org/rules.html), [rules for correcting errors](https://cfconventions.org/errors.html) and [`CONTRIBUTING`](https://github.com/cf-convention/cf-conventions/blob/main/CONTRIBUTING.md).
 New text is in **bold**, deleted text ~~strikethrough~~._
 
-## Contributing to the CF conventions
+# Contributing to the CF conventions
 
 Dear CF community member,
 
@@ -17,8 +17,23 @@ These **rules** ~~contribution guidelines~~ are designed to make it easy to cont
 They are intended to support your work and not to constrict you; if at any time you find them difficult to follow, **please** ask for help.
 Your contribution is valuable and the community will be happy to give a hand.
 
+## Contents
 
-## Rules for Changes to the CF Conventions
+* [Rules for Changes to the CF Conventions](rules)
+  * [Rules for recognising contributions to the development of the CF conventions](recognition_rules)
+  * [Versions and schedule for updating the CF conventions](new_versions)
+  * [Rules for enhancements to the CF conventions and the CF standard name guidelines](enhancement_rules)
+  * [Rules for maintaining consistency between the CF conventions and the CF data model](data_model_rules)
+  * [Rules for maintaining consistency between the CF and UGRID conventions](ugrid_consistency_rules)
+  * [Rules for rectifying flaws in the CF conventions](flaw_rules)
+  * <a name="defect_rules">Rules for correcting defects in CF documents
+  * [Dormant issues](dormant_issues)
+* [Technical guidelines](technicalities)
+  * [Pull requests](pull_requests)
+  * [Text styling](text_styling)
+  * [Infrastructure guide](infrastructure_guide)
+
+## <a name="rules_preamble">Rules for Changes to the CF Conventions</a>
 
 **[_This preamble is all new_]**
 
@@ -60,7 +75,7 @@ The CF conventions committee will ensure that this list includes everyone who ha
 
 ----
 
-### Versions and schedule for updating the CF conventions
+### <a name="new_versions">Versions and schedule for updating the CF conventions</a>
 
 A new version of the conventions is published once a year, with the convention version number incremented.
 It takes a minimum of three weeks for a change to the content of the CF conventions to be merged into the next version.
@@ -176,7 +191,7 @@ However, to facilitate the progress of a proposal that requires data model chang
 
 ----
 
-### Rules for maintaining consistency between the CF and UGRID conventions
+### <a name="ugrid_consistency_rules">Rules for maintaining consistency between the CF and UGRID conventions</a>
 
 CF incorporates named versions of the UGRID conventions without redefining them in the CF conventions document, i.e. CF formally refers to the UGRID conventions document for its description of mesh topologies.
 UGRID has its own governance that is independent of the rules governing the CF conventions, and it is therefore the joint responsibility of the CF and UGRID communities to ensure that changes to one convention are mutually agreeable to the other.
@@ -237,7 +252,7 @@ In this case the issue should be closed, and the change should be proposed as an
 
 ----
 
-### Dormant issues
+### <a name="dormant_issues">Dormant issues</a>
 
 **If an issue falls silent for more than six months without conclusion, any member of the conventions committee may post on the issue to encourage any interested person to resume it within three weeks, if they wish it to remain open.
 If discussion does not resume within three weeks, the issue should be closed with the `dormant` label attached.
@@ -245,9 +260,9 @@ The issue may subsequently be reopened and the `dormant` label removed by anyone
 
 ----
 
-## Technical guidelines
+## <a name="technicalities">Technical guidelines</a>
 
-### Pull requests
+### <a name="pull_requests">Pull requests</a>
 
 Pull requests should be submitted to the `main` branch of the repository.
 Use of other branches is at the discretion of the repository administrators.
@@ -256,7 +271,7 @@ Comments in pull requests should be avoided, unless discussing changes to the wo
 
 ----
 
-### Text styling
+### <a name="text_styling">Text styling</a>
 
 The CF conventions documents and website are generated from a mix of AsciiDoc and Markdown files.
 The files should be formatted in line with the
@@ -269,7 +284,7 @@ and
 
 ----
 
-### Infrastructure guide
+### <a name="infrastructure_guide">Infrastructure guide</a>
 
 _See [548](https://github.com/cf-convention/cf-convention.github.io/issues/548)._
 
