@@ -19,19 +19,19 @@ Your contribution is valuable and the community will be happy to give a hand.
 
 ## Contents
 
-* [Rules for Changes to the CF Conventions](rules)
-  * [Rules for recognising contributions to the development of the CF conventions](recognition_rules)
-  * [Versions and schedule for updating the CF conventions](new_versions)
-  * [Rules for enhancements to the CF conventions and the CF standard name guidelines](enhancement_rules)
-  * [Rules for maintaining consistency between the CF conventions and the CF data model](data_model_rules)
-  * [Rules for maintaining consistency between the CF and UGRID conventions](ugrid_consistency_rules)
-  * [Rules for rectifying flaws in the CF conventions](flaw_rules)
-  * <a name="defect_rules">Rules for correcting defects in CF documents
-  * [Dormant issues](dormant_issues)
-* [Technical guidelines](technicalities)
-  * [Pull requests](pull_requests)
-  * [Text styling](text_styling)
-  * [Infrastructure guide](infrastructure_guide)
+* [Rules for Changes to the CF Conventions](#rules)
+  * [Rules for recognising contributions to the development of the CF conventions](#recognition_rules)
+  * [Versions and schedule for updating the CF conventions](#new_versions)
+  * [Rules for enhancements to the CF conventions and the CF standard name guidelines](#enhancement_rules)
+  * [Rules for maintaining consistency between the CF conventions and the CF data model](#data_model_rules)
+  * [Rules for maintaining consistency between the CF and UGRID conventions](#ugrid_consistency_rules)
+  * [Rules for rectifying flaws in the CF conventions](#flaw_rules)
+  * [Rules for correcting defects in CF documents](#defect_rules)
+  * [Dormant issues](#dormant_issues)
+* [Technical guidelines](#technicalities)
+  * [Pull requests](#pull_requests)
+  * [Text styling](#text_styling)
+  * [Infrastructure guide](#infrastructure_guide)
 
 ## <a name="rules_preamble">Rules for Changes to the CF Conventions</a>
 
