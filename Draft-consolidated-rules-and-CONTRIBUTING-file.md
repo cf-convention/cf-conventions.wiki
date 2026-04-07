@@ -32,8 +32,9 @@ Your contribution is valuable and the community will be happy to give a hand.
   * [Pull requests](#pull_requests)
   * [Text styling](#text_styling)
   * [Infrastructure guide](#infrastructure_guide)
+* [Revision history of the rules](#history)
 
-## <a name="rules_preamble">Rules for Changes to the CF Conventions</a>
+## <a name="rules">Rules for Changes to the CF Conventions</a>
 
 **[_This preamble is all new_]**
 
@@ -290,7 +291,7 @@ _See [548](https://github.com/cf-convention/cf-convention.github.io/issues/548).
 
 ----
 
-## Revision history of the rules
+## <a name="history">Revision history of the rules</a>
 
 * **This document was created by merging the previous rules for enhancements and defects with the existing text of `CONTRIBUTING.md` under [GitHub issue #369](https://github.com/cf-convention/cf-conventions/issues/369).**
 
