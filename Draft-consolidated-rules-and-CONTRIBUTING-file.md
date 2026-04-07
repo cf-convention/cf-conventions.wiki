@@ -97,7 +97,9 @@ This is so it is easy to trace the discussion that led to a given agreed proposa
 **The issue** should convey the content or concept of what is being proposed, with the reasoning, and its effect on all relevant sections of the ~~specification~~ **CF documents**.
 ~~An overview of all actual changes and the impact the changes have on the specification should be clear.~~
 Depending on the length and nature of the proposal, this may require different approaches ~~as described below~~.
-Detailed review of the ~~text~~ **textual changes** may take place **either in the issue or** in a pull request, **but comments in pull requests should not be used for discussion of the issue.**
+Detailed review of the ~~text~~ **textual changes** may take place **either in the issue or** in a pull request, **whichever is clearer**.
+**It may be clearer to comment on specific wording in the context where it occurs in the pull request, but clearer to make suggestions in the issue for global changes to wording or other changes which affect several parts of the text at once. 
+Comments in pull requests should not be used for discussion of the issue in general.**
 This is so that the ~~scientific~~ **conceptual** development of the proposal is easily found in one place, i.e. the GitHub issue.
 
 ~~In general, issues should be used for discussion of proposed changes and pull requests should be used for review of agreed upon changes.
@@ -155,11 +157,11 @@ Alternatively, the suggested conclusion may be that no change should be made, ei
 **For the suggested conclusion to be accepted,** at least three contributors to the discussion must have expressed support for it **in its current form**, including at least two members of the conventions committee. If the moderator personally expresses support, they can be counted among the supporters.
 **If this condition is satisfied,** and no concerns are expressed within the three weeks, **the discussion is concluded as suggested.**
 
-**If the conclusion is that no change should be made, the moderator or a committee member attaches the `agreement_not_to_change` label to the GitHub issue and closes it by stating the outcome.**
+**If the conclusion is that no change should be made, the moderator or anyone with the necessary GitHub permissions attaches the `agreement_not_to_change` label to the GitHub issue and closes it by stating the outcome.**
 ~~An issue may be closed without the merging of a pull request if the change was not accepted by the community.~~
 In this case the issue may be reopened for further discussion at a later date.
 
-**Otherwise, the proposal is accepted in the agreed form as soon as the pull request is ready, including an entry for the issue in the revision history at the end of the conventions document. The moderator or a committee member attaches the `change_agreed` label to the GitHub issue, checks that the pull request is linked to the issue, merges the pull request and closes the issue by stating the outcome.**
+**Otherwise, the proposal is accepted in the agreed form as soon as the pull request is ready, including an entry for the issue in the revision history at the end of the conventions document. The moderator or anyone with the necessary GitHub permissions attaches the `change_agreed` label to the GitHub issue, checks that the pull request is linked to the issue, merges the pull request and closes the issue by stating the outcome. It may be useful for someone other than the author of the pull request to check and merge it, to reduce the possibility of oversights, but this is not a requirement.**
 
 If subsequent discussion is required after the pull request has been merged then a new issue should be raised, rather than reopening the closed issue.
 
