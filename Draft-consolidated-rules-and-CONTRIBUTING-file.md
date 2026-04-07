@@ -23,6 +23,10 @@ Your contribution is valuable and the community will be happy to give a hand.
   * [Rules for recognising contributions to the development of the CF conventions](#recognition_rules)
   * [Versions and schedule for updating the CF conventions](#new_versions)
   * [Rules for enhancements to the CF conventions and the CF standard name guidelines](#enhancement_rules)
+    * [Conduct and moderation of the discussion on the GitHub issue](#conduct)
+    * [The role of interactive discussions in resolving the issue](#meetings)
+    * [Reaching a conclusion to the issue](#conclusions)
+    * [Possible outcomes of the issue](#outcomes)
   * [Rules for maintaining consistency between the CF conventions and the CF data model](#data_model_rules)
   * [Rules for maintaining consistency between the CF and UGRID conventions](#ugrid_consistency_rules)
   * [Rules for rectifying flaws in the CF conventions](#flaw_rules)
@@ -97,18 +101,14 @@ This is so it is easy to trace the discussion that led to a given agreed proposa
 **The issue** should convey the content or concept of what is being proposed, with the reasoning, and its effect on all relevant sections of the ~~specification~~ **CF documents**.
 ~~An overview of all actual changes and the impact the changes have on the specification should be clear.~~
 Depending on the length and nature of the proposal, this may require different approaches ~~as described below~~.
-Detailed review of the ~~text~~ **textual changes** may take place **either in the issue or** in a pull request, **whichever is clearer**.
-**It may be clearer to comment on specific wording in the context where it occurs in the pull request, but clearer to make suggestions in the issue for global changes to wording or other changes which affect several parts of the text at once. 
+**A pull request may be opened once the discussion has reached the stage of discussing the text in detail, but detailed review of the ~~text~~ **textual changes** may take place **either in the issue or** in a pull request, **whichever is clearer**.
+**For instance, it can be clearer to comment on specific wording in the context where it occurs in the pull request, but clearer to make suggestions in the issue for global changes to wording or other changes which affect several parts of the text at once. 
 Comments in pull requests should not be used for discussion of the issue in general.**
 This is so that the ~~scientific~~ **conceptual** development of the proposal is easily found in one place, i.e. the GitHub issue.
 
 ~~In general, issues should be used for discussion of proposed changes and pull requests should be used for review of agreed upon changes.
 In other words, if the content or concept of what is being proposed needs to be vetted by the community it should be vetted in an issue.
 If the proposal is non-controversial (such as a typo correction) or has been agreed to in concept in an issue...~~
-
-It is expected that everyone with an interest will contribute to the discussion and to achieving a consensus ~~during this stage~~ **in the GitHub issue**.
-During the discussion, if an objection is raised, answered and not reasserted, ~~the moderator will assume~~ **it will be assumed that** the objection has been dropped.
-However, since consensus is the best outcome, it will be helpful if anyone who expresses an objection explicitly withdraws it on changing their mind or deciding to accept the majority view.
 
 **During the discussion, the implications of the proposal for the CF data model, and vice-versa, must be considered, following the [additional rules](#data_model_rules) for the data model.**
 
@@ -117,6 +117,12 @@ However, since consensus is the best outcome, it will be helpful if anyone who e
 **In some cases, examples of netCDF files or pseudocode to illustrate the idea may be necessary to inform the discussion and give confidence that the proposal is not flawed.
 By default, these are not necessary, but they must be provided by the proposer if requested during the discussion.
 In case of any disagreement about the need, the conventions committee will arbitrate.**
+
+#### <a name="conduct">Conduct and moderation of the discussion on the GitHub issue</a>:
+
+It is expected that everyone with an interest will contribute to the discussion and to achieving a consensus ~~during this stage~~ **in the GitHub issue**.
+During the discussion, if an objection is raised, answered and not reasserted, ~~the moderator will assume~~ **it will be assumed that** the objection has been dropped.
+However, since consensus is the best outcome, it will be helpful if anyone who expresses an objection explicitly withdraws it on changing their mind or deciding to accept the majority view.
 
 **If the discussion needs a moderator to help it progress, any** member of the conventions committee, or another suitably qualified person, **may** volunteer to moderate **it** ~~the discussion~~, **including the proposer (provided they are sufficiently objective and neutral)**.
 If no-one volunteers, the chairman of the committee will ask someone to do it.
@@ -129,6 +135,8 @@ A maintainer (who might be the moderator!) merges the issue at earliest on the a
 
 The moderator ~~periodically summarises discussion on github, keeps it~~ **should try to keep the discussion** moving forward ~~and tries to achieve~~ **towards** a consensus.
 **If the discussion stalls before reaching a conclusion, the moderator should try to restart it, for instance by asking specific individuals to respond to particular points, to clarify whether they support the proposal or whether they have outstanding concerns.**
+
+#### <a name="meetings">The role of interactive discussions in resolving the issue</a>:
 
 The moderator is encouraged to organize ~~conference calls and/or webex-type interactions~~ **discussion meetings** if this might help resolve an issue more quickly.
 **The arguments presented and any conclusions reached in such a meeting should be summarised afterwards in the GitHub issue, for the record and so that everyone can continue to be involved in further discussion.
@@ -145,6 +153,8 @@ When the group has finished its work, it reports its decisions on the GitHub iss
 Thereafter, the discussion resumes on the issue as usual, except that no objections may be made to the substance of the group's decisions.
 However, comments and concerns may be made about the proposed wording of changes, of the same kind as would normally be treated as defects.**
 
+#### <a name="conclusions">Reaching a conclusion to the issue</a>:
+
 **At any point when there are no outstanding concerns, and a consensus appears to be within reach, the moderator or anyone else may suggest a conclusion to the discussion, and call for any further support to be expressed, comments made or concerns stated, within the following three weeks.
 The suggested conclusion should set out the exact changes to the text now proposed (following the discussion), either in the issue, or transcribed into a pull request linked to the issue; during the three weeks, a pull request should be prepared to implement any proposed changes if this has not previously been done.
 Alternatively, the suggested conclusion may be that no change should be made, either because no change is necessary, or because it has not been possible to agree about any change.**
@@ -156,6 +166,8 @@ Alternatively, the suggested conclusion may be that no change should be made, ei
 
 **For the suggested conclusion to be accepted,** at least three contributors to the discussion must have expressed support for it **in its current form**, including at least two members of the conventions committee. If the moderator personally expresses support, they can be counted among the supporters.
 **If this condition is satisfied,** and no concerns are expressed within the three weeks, **the discussion is concluded as suggested.**
+
+#### <a name="outcomes">Possible outcomes of the issue</a>:
 
 **If the conclusion is that no change should be made, the moderator or anyone with the necessary GitHub permissions attaches the `agreement_not_to_change` label to the GitHub issue and closes it by stating the outcome.**
 ~~An issue may be closed without the merging of a pull request if the change was not accepted by the community.~~
