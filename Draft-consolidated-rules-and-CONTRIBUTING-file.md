@@ -101,7 +101,7 @@ This is so it is easy to trace the discussion that led to a given agreed proposa
 **The issue** should convey the content or concept of what is being proposed, with the reasoning, and its effect on all relevant sections of the ~~specification~~ **CF documents**.
 ~~An overview of all actual changes and the impact the changes have on the specification should be clear.~~
 Depending on the length and nature of the proposal, this may require different approaches ~~as described below~~.
-**A pull request may be opened once the discussion has reached the stage of discussing the text in detail, but detailed review of the ~~text~~ **textual changes** may take place **either in the issue or** in a pull request, **whichever is clearer**.
+**A pull request may be opened once the discussion has reached the stage of discussing the text in detail, and review of the textual changes may take place either in the pull request or in the issue, whichever is clearer.**
 **For instance, it can be clearer to comment on specific wording in the context where it occurs in the pull request, but clearer to make suggestions in the issue for global changes to wording or other changes which affect several parts of the text at once. 
 Comments in pull requests should not be used for discussion of the issue in general.**
 This is so that the ~~scientific~~ **conceptual** development of the proposal is easily found in one place, i.e. the GitHub issue.
