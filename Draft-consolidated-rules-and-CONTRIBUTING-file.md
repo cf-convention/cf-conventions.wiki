@@ -1,6 +1,6 @@
 _See [issue 369](https://github.com/cf-convention/cf-conventions/issues/369).
 This file consolidates the text from the existing [rules for changes](https://cfconventions.org/rules.html), [rules for correcting errors](https://cfconventions.org/errors.html) and [`CONTRIBUTING`](https://github.com/cf-convention/cf-conventions/blob/main/CONTRIBUTING.md).
-New text is in _italic_, deleted text ~~strikethrough~~._
+New text is in italic, deleted text ~~strikethrough~~._
 
 # Contributing to the CF conventions
 
