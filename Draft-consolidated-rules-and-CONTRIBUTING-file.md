@@ -40,7 +40,7 @@ Your contribution is valuable and the community will be happy to give a hand.
 
 ## <a name="rules">Rules for Changes to the CF Conventions</a>
 
-_[_This preamble is all new_]_
+_[_This preamble is mostly new_]_
 
 These rules apply to the CF conventions document and the conformance document.
 ~~This set of guidelines provides a brief overview of~~ _They describe_ the practices and procedures that should be used in fixing, updating, or adding to the conventions.
@@ -63,8 +63,8 @@ To propose such a change, include it in the existing open `defect` issue for "Tr
 
 The [rules for enhancements](#enhancement_rules) (1) and the [rules for defects](#defect_rules) (2 and 3) are different, as described below.
 
-_Changes to the standard name guidelines are classified as enhancements or corrections to defects, and follow the same [rules for enhancements](#enhancement_rules) and [rules for defects](#defect_rules).
-Since the standard name guidelines are stored in the [CF vocabularies repository](https://github.com/cf-convention/vocabularies), `enhancement` and `defect` issues applying to the guidelines should be opened in that repository, not in the conventions repository._
+Changes to the standard name guidelines are classified as enhancements or corrections to defects, and follow the same [rules for enhancements](#enhancement_rules) and [rules for defects](#defect_rules).
+Since the standard name guidelines are stored in the [CF vocabularies repository](https://github.com/cf-convention/vocabularies), `enhancement` and `defect` issues applying to the guidelines should be opened in that repository, not in the conventions repository.
 
 ----
 
