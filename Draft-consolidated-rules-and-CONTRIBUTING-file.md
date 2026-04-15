@@ -55,7 +55,7 @@ Changes are of three kinds:
 
 3. Corrections to trivial defects, where the text contains broken links, typos, spelling mistakes, formatting errors, etc., which make the document less usable but do not cause misinterpretations.
 
-We use [labels](https://github.com/cf-convention/cf-conventions/labels), automatically applied when creating a new issue, to distinguish `enhancement` and `defect` changes.
+We use [labels](https://github.com/cf-convention/cf-conventions/labels), applied when creating a new issue, to distinguish `enhancement` and `defect` changes.
 Changes for enhancements (1) and substantial defects (2) are noted in the [revision history](https://cfconventions.org/cf-conventions/cf-conventions.html#revhistory) of the CF conventions document, in order to make users aware of them.
 To propose such a change, please open a [new conventions issue](https://github.com/cf-convention/cf-conventions/issues/new/choose) with the right label (`enhancement` or `defect`), and follow its template.
 Changes for trivial defects (3) are not noted in the revision history.
