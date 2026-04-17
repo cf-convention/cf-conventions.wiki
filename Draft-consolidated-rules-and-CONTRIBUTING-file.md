@@ -140,8 +140,7 @@ _If the discussion stalls before reaching a conclusion, the moderator should try
 #### <a name="meetings">The role of interactive discussions in resolving the issue</a>:
 
 The moderator is encouraged to organize ~~conference calls and/or webex-type interactions~~ _discussion meetings_ if this might help resolve an issue more quickly.
-_The arguments presented and any conclusions reached in such a meeting should be summarised afterwards in the GitHub issue, for the record and so that everyone can continue to be involved in further discussion.
-An LLM might help by drafting a summary of an oral discussion if a recording is made of it._
+_The arguments presented and any conclusions reached in such a meeting should be summarised afterwards in the GitHub issue, for the record and so that everyone can continue to be involved in further discussion._
 
 _If it proves impossible to resolve disagreements after considerable efforts by discussion on GitHub and in one-off meetings, anyone may propose on the issue that a group should be convened to meet online with the aim of reaching decisions on the issue on behalf of the community.
 When this proposal is made, anyone who is concerned about the outcome of the issue should be strongly encouraged to join the group.
